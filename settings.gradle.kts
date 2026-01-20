@@ -1,0 +1,1 @@
+rootProject.name = "familybudget-backend-microservice-basic-starter"
